@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+  }
+  body {
+    background-color: #FFF7FC;
+    color: #1F2937;
+  }
+}
+
+.pinkride-gradient {
+  background: linear-gradient(135deg, #EC4899 0%, #7C3AED 100%);
+}
+
+.pinkride-gradient-soft {
+  background: linear-gradient(135deg, #FCE7F3 0%, #EDE9FE 100%);
+}
+
+.leaflet-container {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  z-index: 10;
+}

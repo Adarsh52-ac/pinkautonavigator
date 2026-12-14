@@ -1,0 +1,18 @@
+{
+  "name": "PinkRide Goa",
+  "short_name": "PinkRide",
+  "description": "Safe Rides. Empowered Women. Auto-rickshaw booking across Goa.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF7FC",
+  "theme_color": "#EC4899",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/pinkride-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

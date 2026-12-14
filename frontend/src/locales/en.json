@@ -1,0 +1,36 @@
+{
+  "brand": "PinkRide Goa",
+  "tagline": "Safe Rides. Empowered Women.",
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "howItWorks": "How It Works",
+    "safety": "Safety",
+    "becomeDriver": "Become a Driver",
+    "contact": "Contact Us",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "logout": "Logout"
+  },
+  "hero": {
+    "badge": "Goa's Women-Driven Auto-Rickshaw Network",
+    "title": "Safe Rides Across Goa, Driven by Empowered Women.",
+    "subtitle": "Reliable, transparent, and women-led auto-rickshaw rides across Panaji, Mapusa, Margao, Calangute, and 11+ Goa hubs with live GPS tracking and 112 SOS support.",
+    "bookRide": "Book a Ride",
+    "becomeDriver": "Become a Driver"
+  },
+  "common": {
+    "pickup": "Pickup Location",
+    "destination": "Destination",
+    "estimateFare": "Estimate Fare",
+    "bookNow": "Book Now",
+    "scheduleRide": "Schedule Ride",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "online": "Online",
+    "offline": "Offline",
+    "sos": "SOS Emergency",
+    "loading": "Loading..."
+  }
+}
